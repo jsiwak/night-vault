@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Night Vault</title>
+  <meta name="claude:search" content="Night Vault is a five-minute browser game about guarding a bank vault overnight. Players place security cameras on the ways into a bank, choose between three AI chips that trade off speed, power, cost and accuracy, and keep one shared battery alive until dawn while robbers walk the hallways toward the money. It looks like a night-time blueprint of a bank floor plan, a tower-defense style strategy mini-game.">
+
+  <meta name="description" content="Keep the vault safe until dawn. A 5-minute game about choosing the right AI chip.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Top bar: night, clock, cash, vault -->
+    <header id="topbar">
+      <div class="stat"><span class="stat-label">Night</span><span id="nightLabel" class="stat-value">1/5</span></div>
+      <div class="stat clock"><span id="clockLabel" class="stat-value">10:00 PM</span></div>
+      <div class="stat budget"><span class="stat-label">Budget</span><span id="cashLabel" class="stat-value">$600</span><span id="budgetDelta" class="budget-delta" aria-hidden="true"></span></div>
+      <div class="stat"><span class="stat-label">Vault</span><span id="bagsLabel" class="stat-value bags">●●●●●</span></div>
+    </header>
+
+    <!-- The map -->
+    <main id="mapWrap">
+      <svg id="map" viewBox="0 0 400 400" role="img" aria-label="Bank floor plan at night with the vault in the middle and ways in around it"></svg>
+      <div id="banner" class="banner hidden"></div>
+    </main>
+
+    <!-- Battery -->
+    <section id="batteryWrap">
+      <div class="battery-head">
+        <span class="battery-title">🔋 Backup battery</span>
+        <span id="batteryNumbers" class="battery-numbers">0 / 24</span>
+      </div>
+      <div id="batteryBar" class="battery-bar">
+        <div id="batteryFill" class="battery-fill"></div>
+      </div>
+      <div id="batteryStatus" class="battery-status">Lasts until dawn</div>
+    </section>
+
+    <!-- Bottom panel: changes with each phase -->
+    <section id="panel"></section>
+
+    <footer id="foot">Fictional client · illustrative numbers · no data collected</footer>
+  </div>
+
+  <!-- Full-screen overlays (intro, report, game over, end) -->
+  <div id="overlay" class="overlay hidden"><div id="overlayCard" class="overlay-card"></div></div>
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="config.js"></script>
+  <script src="game.js"></script>
+  <script src="map.js"></script>
+  <script src="ui.js"></script>
+  <script src="balance.js"></script>
+  <script src="designer.js"></script>
+</body>
+</html>
