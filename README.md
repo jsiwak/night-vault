@@ -2,7 +2,7 @@
 
 **A 5-minute browser game that teaches one product idea through play: on a device, speed, power, cost and accuracy trade off against each other, so the fastest chip isn't always the right chip.**
 
-Built as a solutions engineering case study for a fictional chip maker, Halden Microsystems, and its low-power H-Series edge-AI chips. All figures are illustrative.
+Built as a solutions engineering case study for fictional products.
 
 ### ▶ [Play it](https://jsiwak.github.io/night-vault/) · 🛠 [Designer mode](https://jsiwak.github.io/night-vault/#designer)
 
